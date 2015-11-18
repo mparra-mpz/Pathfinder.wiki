@@ -1,7 +1,9 @@
-This project is divide in 5 sections.
+# Pathfinder
 
-1. [Control Movements](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements)
-1. Line Follower
-1. Radio Control
-1. Bluetooth Control
-1. Obstacle Detection
+Pathfinder is a robotic project to resolve 5 simple challenges during November 2015, the 5 chanllenges were divided in the following categories.
+
+* [Control Movements](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements)
+* Line Follower
+* Radio Control
+* Bluetooth Control
+* Obstacle Detection
