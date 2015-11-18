@@ -1,1 +1,8 @@
-lalal
+In this section we will design and develop the hardware and the software to control the rover movements.
+
+## Harware Components
+* [Arduino Uno R3](https://www.arduino.cc/en/Main/ArduinoBoardUno)
+* [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002))
+* [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ)
+
+In my first draw of this project I plan to use a [H bridge](https://en.wikipedia.org/wiki/H_bridge) to control the motors
