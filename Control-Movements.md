@@ -12,4 +12,4 @@ In my first draw of this project I plan to use a [H bridge](https://en.wikipedia
 ## Software Components
 * [Fritzing](http://fritzing.org/home/)
 
-All the electronic diagrams were made using Fritzing, read Fritzing documentation to install the program in your operative system.
+All the electronic diagrams in this project were made using Fritzing, read Fritzing documentation to install the program in your operative system.
