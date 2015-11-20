@@ -26,6 +26,7 @@ In the image the most notorious details are:
 In the [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ) the front motors are inverted to the back motors as we can see in the next image:
 
 ![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/4x4-robot.jpg)
+
 Image from [BricoGeek](http://blog.bricogeek.com/noticias/tutoriales/tutorial-robot-4x4-con-arduino/).
 
 So, if we want that the back and front motors move in the same direction (foward or reverse) we must perform the arrenge previously described. Other important details are:
