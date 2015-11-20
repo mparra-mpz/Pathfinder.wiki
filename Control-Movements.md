@@ -1,8 +1,8 @@
 * [Harware Components](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#harware-components)
 * [Software Components](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#software-components)
 * [Hadrware Assembly](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#hadrware-assembly)
-* [References](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#references)
 * [Movement Control Library](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#movement-control-library)
+* [References](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#references)
 
 In this section we will design and develop the hardware and the software to control the rover movements.
 
@@ -49,6 +49,7 @@ Finally this is how my "rover" looks:
 To control the rover movement I developed the library [Pirate4WD](https://github.com/mparra-mpz/Pathfinder/tree/master/arduino/Pirate4WD), the library have 2 examples, **Movements:** to test the rover movements and **Speed:** to test the rover speed, both tests will help to check if the rover cabling is correct. To use the library you have to include the following lines:
 
 `#include <Pirate4WD.h>
+
 Pirate4WD rover = Pirate4WD(4,5,7,6);
 `
 
