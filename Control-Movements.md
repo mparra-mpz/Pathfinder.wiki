@@ -2,6 +2,7 @@
 * [Software Components](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#software-components)
 * [Hadrware Assembly](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#hadrware-assembly)
 * [References](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#references)
+* [Movement Control Library](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#movement-control-library)
 
 In this section we will design and develop the hardware and the software to control the rover movements.
 
