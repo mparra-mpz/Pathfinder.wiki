@@ -16,7 +16,19 @@ All the electronic diagrams in this project were made using Fritzing, read Fritz
 
 ## Hadrware Assembly
 In this wiki I will not talk about the [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ) assembly and performance, but in this [great review](http://www.rugcommunity.org/page/dfrobot-4wd-arduino-mobile) you can find this information and several videos explaining clearly how to buid the [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ). So we will concetrate in the motor cabling, please take 2 minutes and study the following image. 
+
 ![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Pathfinder_bb.png)
+
+In the image the most notorious details are:
+* The postive terminal in the back motors is connect to the negative terminal in the front motors.
+* The negative terminal in the back motors is connect to the positive terminal in the front motors.
+
+In the [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ) the front motors are inverted to the back motors as we can see in the next image.
+
+So, if we want that the back and front motors move in the same direction (foward or reverse) we must perform the arrenge previously described. Other important details are:
+
+* The M1 and M2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the rover movement direction, so we can connect to a normal pin in the arduino, in my project I connect the M1 to arduino pin 4 and the M2 to arduino pin 7.
+* The E1 and E2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the rover speed, so these pins always should be connect to a pulse width modulation (PWM) pin in the arduino, in my project I connect the E1 to arduino pin 5 and the E2 to arduino pin 6.
 
 ## References.
 * [RUG Community](http://www.rugcommunity.org/page/dfrobot-4wd-arduino-mobile)
