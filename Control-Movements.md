@@ -44,7 +44,7 @@ Finally this is how my "rover" looks:
 ![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover2.jpg)
 ![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover3.jpg)
 
-## DFRobot Pirate 4WD] and DFRobot DF-MD V1.3 Library
+## DFRobot Pirate 4WD Library
 balald
 
 ## References
