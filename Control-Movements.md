@@ -34,6 +34,11 @@ So, if we want that the back and front motors move in the same direction (foward
 * The M1 and M2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the rover movement direction, so we can connect to a normal pin in the arduino, in my project I connect the M1 to arduino pin 4 and the M2 to arduino pin 7.
 * The E1 and E2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the rover speed, so these pins always should be connect to a pulse width modulation (PWM) pin in the arduino, in my project I connect the E1 to arduino pin 5 and the E2 to arduino pin 6.
 
+Finally this is how my "rover" looks:
+![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover1.jpg)
+![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover2.jpg)
+![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover3.jpg)
+
 ## References
 * [RUG Community](http://www.rugcommunity.org/page/dfrobot-4wd-arduino-mobile)
 * [BricoGeek](http://blog.bricogeek.com/noticias/tutoriales/tutorial-robot-4x4-con-arduino/)
