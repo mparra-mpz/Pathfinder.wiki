@@ -54,6 +54,18 @@ To control the rover movement I developed the library [Pirate4WD](https://github
 
 Note that pin 4 is M1, E1 is 5, M2 is 7 and E3 is 6. The following command helps to set the speed and set the rover direction:
 
+`rover.setSpeed(200);`
+
+`rover.foward();`
+
+`rover.reverse();`
+
+`rover.left();`
+
+`rover.right();`
+
+`rover.stop();`
+
 ## References
 * [RUG Community](http://www.rugcommunity.org/page/dfrobot-4wd-arduino-mobile)
 * [BricoGeek](http://blog.bricogeek.com/noticias/tutoriales/tutorial-robot-4x4-con-arduino/)
