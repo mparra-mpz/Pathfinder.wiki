@@ -50,9 +50,10 @@ To control the rover movement I developed the library [Pirate4WD](https://github
 
 `#include <Pirate4WD.h>`
 
+`Pirate4WD(int _M1, int _E1, int _M2, int _E2);`
+Note that pin 4 is M1, E1 is 5, M2 is 7 and E3 is 6. 
 `Pirate4WD rover = Pirate4WD(4,5,7,6);`
-
-Note that pin 4 is M1, E1 is 5, M2 is 7 and E3 is 6. The following command helps to set the speed and the direction.
+The following command helps to set the speed and the direction.
 
 `rover.setSpeed(200);`
 
