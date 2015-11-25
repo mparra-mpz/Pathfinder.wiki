@@ -17,6 +17,8 @@ The QRD1114 Sensor detect the infrared light reflect on an objec. A black object
 
 ## Hadrware Assembly
 
+## Line Follower Library and Sketch
+
 ## References
 * [MechaSolution](http://mechasolution-us.com/index.php?dispatch=products.view&product_id=309)
 * [Bildr](http://bildr.org/2011/03/various-proximity-sensors-arduino/)
