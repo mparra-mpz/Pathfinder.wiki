@@ -46,13 +46,14 @@ Finally this is how my "rover" looks:
 ![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover3.jpg)
 
 ## Movement Control Library
-To control the rover movement I developed the library [Pirate4WD](https://github.com/mparra-mpz/Pathfinder/tree/master/arduino/Pirate4WD), the library have 2 examples, **Movements** to test the rover movements and **Speed** to test the rover speed, both tests will help to check if the rover cabling is correct. To use the library you have to include the following lines:
+To control the rover movement I developed the library [Pirate4WD](https://github.com/mparra-mpz/Pathfinder/tree/master/arduino/Pirate4WD), the library have 2 examples, **Movements** to test the rover movements and **Speed** to test the rover speed, both tests will help to check if the rover cabling is correct. To include the library you have to write the following line.
 
 `#include <Pirate4WD.h>`
 
-`Pirate4WD(int _M1, int _E1, int _M2, int _E2);`
-Note that pin 4 is M1, E1 is 5, M2 is 7 and E3 is 6. 
+The library constructor was difined: `Pirate4WD(int M1, int E1, int M2, int E2)`.Note that pin 4 is M1, E1 is 5, M2 is 7 and E3 is 6, so to call the library you have to write:
+
 `Pirate4WD rover = Pirate4WD(4,5,7,6);`
+
 The following command helps to set the speed and the direction.
 
 `rover.setSpeed(200);`
