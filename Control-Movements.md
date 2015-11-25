@@ -19,7 +19,7 @@ In my first draw of this project I plan to use a [H bridge](https://en.wikipedia
 * [Arduino IDE](https://www.arduino.cc/en/Main/Software)
 * [Fritzing](http://fritzing.org/home/)
 
-All the electronic diagrams in this project were made using Fritzing, read Fritzing documentation to install the program in your operative system.
+All the electronic diagrams in this project were made using [Fritzing](http://fritzing.org/home/), read [Fritzing](http://fritzing.org/home/) documentation to install the program in your operative system. The [Arduino IDE](https://www.arduino.cc/en/Main/Software) will be use to create and load the arduino sketches. 
 
 ## Hadrware Assembly
 In this wiki I will not talk about the [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ) assembly and performance, but in this [great review](http://www.rugcommunity.org/page/dfrobot-4wd-arduino-mobile) you can find this information and several videos explaining clearly how to buid the [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ). So we will concetrate in the motor cabling, please take 2 minutes and study the following image:
