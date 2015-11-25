@@ -4,7 +4,7 @@
 * [Movement Control Library](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#movement-control-library)
 * [References](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#references)
 
-In this section we will design and develop the hardware and the software to control the rover movements.
+In this section we will design and develop the hardware and software to control the rover movements.
 
 ## Harware Components
 * [Arduino Uno R3](https://www.arduino.cc/en/Main/ArduinoBoardUno)
