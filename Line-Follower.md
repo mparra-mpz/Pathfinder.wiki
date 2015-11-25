@@ -1,3 +1,9 @@
-# Hardware Components
+In this section we will design and develop the hardware and software to detect a black line, then we will integrate the [Control Movements](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements) section, to build a rover able to follow a black line.
 
-* 
+# Hardware Components
+* [Control Movements Hardware Components](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#harware-components)
+* QRD1114 Reflective Object Sensor
+* 220[Ω] and 4,7[KΩ] resistances.
+
+# Software Components
+* [Control Movements Software Component](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#software-components)
