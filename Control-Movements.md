@@ -41,32 +41,31 @@ So, if we want that the back and front motors move in the same direction (foward
 * The E1 and E2 pins in the [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002)) control the rover speed, so these pins always should be connect to a pulse width modulation (PWM) pin in the arduino, in my project I connect the E1 to arduino pin 5 and the E2 to arduino pin 6.
 
 Finally this is how my "rover" looks:
+
 ![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover1.jpg)
+
 ![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover2.jpg)
+
 ![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/Rover3.jpg)
 
 ## Movement Control Library
 To control the rover movement I developed the library [Pirate4WD](https://github.com/mparra-mpz/Pathfinder/tree/master/arduino/Pirate4WD), the library have 2 examples, **Movements** to test the rover movements and **Speed** to test the rover speed, both tests will help to check if the rover cabling is correct. To include the library you have to write the following line.
-
-`#include <Pirate4WD.h>`
-
+```c
+#include <Pirate4WD.h>
+```
 The library constructor was difined: `Pirate4WD(int M1, int E1, int M2, int E2)`.Note that pin 4 is M1, E1 is 5, M2 is 7 and E3 is 6, so to call the library you have to write:
-
-`Pirate4WD rover = Pirate4WD(4,5,7,6);`
-
+```c
+Pirate4WD rover = Pirate4WD(4,5,7,6);
+```
 The following command helps to set the speed and the direction.
-
-`rover.setSpeed(200);`
-
-`rover.foward();`
-
-`rover.reverse();`
-
-`rover.left();`
-
-`rover.right();`
-
-`rover.stop();`
+```c
+rover.setSpeed(200);
+rover.foward();
+rover.reverse();
+rover.left();
+rover.right();
+rover.stop();
+```
 
 ## References
 * [RUG Community](http://www.rugcommunity.org/page/dfrobot-4wd-arduino-mobile)
