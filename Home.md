@@ -3,7 +3,7 @@
 Pathfinder is a robotic project to resolve 5 simple challenges during November 2015, the 5 chanllenges were divided in the following categories.
 
 * [Control Movements](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements)
-* Line Follower
+* [Line Follower](https://github.com/mparra-mpz/Pathfinder/wiki/Line-Follower)
 * Radio Control
 * Bluetooth Control
 * Obstacle Detection
