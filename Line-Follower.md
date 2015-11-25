@@ -17,7 +17,7 @@ The QRD1114 Sensor detect the infrared light reflect on an objec. A black object
 
 ## Hadrware Assembly
 
-## Line Follower Library and Sketch
+## QRD1114 Library and Line Follower Sketch
 
 ## References
 * [MechaSolution](http://mechasolution-us.com/index.php?dispatch=products.view&product_id=309)
