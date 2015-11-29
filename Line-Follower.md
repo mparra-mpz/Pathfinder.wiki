@@ -14,7 +14,7 @@ In this section we will design and develop the hardware and software to detect a
 The QRD1114 Sensor detect the infrared light reflect on an objec. A black object absorb the infrared light, so when a QRD1114 Sensor pass over a black line no signal will be detect. We will use 2 resistances (220[Ω] and 4,7[KΩ]) to control the transmitter and the receptor in the QRD1114 Sensor.
 
 ## Software Components
-* [Control Movements Software Component](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#software-components)
+* [Control Movements Software Components](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#software-components)
 
 ## Hadrware Assembly
 
