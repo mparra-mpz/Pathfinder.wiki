@@ -17,7 +17,7 @@ The QRD1114 Sensor detect the infrared light reflect on an objec. A black object
 * [Control Movements Software Components](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#software-components)
 
 ## Hadrware Assembly
-
+![baba](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/LineFollower2_bb.png)
 ## QRD1114 Library and Line Follower Sketch
 
 ## References
