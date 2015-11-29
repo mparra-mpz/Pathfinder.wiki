@@ -1,7 +1,7 @@
 * [Hardware Components](https://github.com/mparra-mpz/Pathfinder/wiki/Line-Follower#hardware-components)
 * [Software Components](https://github.com/mparra-mpz/Pathfinder/wiki/Line-Follower#software-components)
 * [Hardware Assembly](https://github.com/mparra-mpz/Pathfinder/wiki/Line-Follower#hadrware-assembly)
-
+* [QRD1114 Library](https://github.com/mparra-mpz/Pathfinder/wiki/Line-Follower#qrd1114-library)
 * [References](https://github.com/mparra-mpz/Pathfinder/wiki/Line-Follower#references)
 
 In this section we will design and develop the hardware and software to detect a black line, then we will integrate the [Control Movements](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements) section, to build a rover able to follow a black line.
