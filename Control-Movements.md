@@ -68,6 +68,12 @@ rover.right();
 rover.stop();
 ```
 
+To get the rover speed and direction you can use the following commands.
+```c
+rover.getSpeed();
+rover.getDirection();
+```
+
 ## References
 * [RUG Community](http://www.rugcommunity.org/page/dfrobot-4wd-arduino-mobile)
 * [BricoGeek](http://blog.bricogeek.com/noticias/tutoriales/tutorial-robot-4x4-con-arduino/)
