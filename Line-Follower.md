@@ -31,15 +31,24 @@ The shield assembly in home looks like this.
 ![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/LineFollowerShield.jpg)
 
 ## QRD1114 Library
-The following command helps to set the speed and the direction.
+To call the QRD1114 Library we need to include the following lines, according to our cabling A0 is the right sensor and A1 is the left sensor, the sensor tolerance was set to 10%, this value it depends of the sensor height from the floor.
 ```c
-rover.setSpeed(200);
-rover.foward();
-rover.reverse();
-rover.left();
-rover.right();
-rover.stop();
+#include <QRD1114.h> 
+QRD1114 detector = QRD1114(A0,A1,10);
 ```
+
+To calibrate the sensors to avoid false positives, we use the line:
+```c
+detector.calibrateSensors();
+```
+
+Finally to read the sensor values and get the rover direction we use the following functions:
+```c
+detector.readSensors();
+detector.getDirection();
+```
+
+## Line Follower Sketch
 
 ## References
 * [MechaSolution](http://mechasolution-us.com/index.php?dispatch=products.view&product_id=309)
