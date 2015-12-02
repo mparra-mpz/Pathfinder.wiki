@@ -50,6 +50,7 @@ detector.getDirection();
 ```
 
 ## Line Follower Sketch
+The [sketch](https://github.com/mparra-mpz/Pathfinder/blob/master/arduino/LineFollower/LineFollower.ino) is very well documented.
 
 ## References
 * [MechaSolution](http://mechasolution-us.com/index.php?dispatch=products.view&product_id=309)
