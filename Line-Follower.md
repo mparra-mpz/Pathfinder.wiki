@@ -50,7 +50,7 @@ detector.getDirection();
 ```
 
 ## Line Follower Sketch
-The [sketch](https://github.com/mparra-mpz/Pathfinder/blob/master/arduino/LineFollower/LineFollower.ino) is very well documented.
+The [sketch](https://github.com/mparra-mpz/Pathfinder/blob/master/arduino/LineFollower/LineFollower.ino) have comments explaining the rover behaviour.In the [video](https://youtu.be/i-cvm-XD4x8) you can see how the rover complete the circuit following a black line. You can make several improvements in the sketch and in the Pirate 4WD library to to obtain fluid movements in the rover, but for the moment the objective was accomplished.
 
 ## References
 * [MechaSolution](http://mechasolution-us.com/index.php?dispatch=products.view&product_id=309)
