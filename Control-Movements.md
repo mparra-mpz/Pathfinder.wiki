@@ -74,7 +74,7 @@ rover.getSpeed();
 rover.getDirection();
 ```
 
-In the following [video](https://youtu.be/HoN5aC3YJ3M) you can seehow the rover moves (like a Jagger).
+In the following [video](https://youtu.be/HoN5aC3YJ3M) you can see how the rover moves (like a Jagger).
 
 ## References
 * [RUG Community](http://www.rugcommunity.org/page/dfrobot-4wd-arduino-mobile)
