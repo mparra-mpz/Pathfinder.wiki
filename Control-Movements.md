@@ -1,4 +1,4 @@
-* [Harware Components](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#harware-components)
+* [Hardware Components](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#harware-components)
 * [Software Components](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#software-components)
 * [Hadrware Assembly](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#hadrware-assembly)
 * [Movement Control Library](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#movement-control-library)
@@ -6,7 +6,7 @@
 
 In this section we will design and develop the hardware and software to control the rover movements.
 
-## Harware Components
+## Hardware Components
 * [Arduino Uno R3](https://www.arduino.cc/en/Main/ArduinoBoardUno)
 * [DFRobot DF-MD V1.3](http://www.dfrobot.com/wiki/index.php?title=MD1.3_2A_Dual_Motor_Controller_(SKU:_DRI0002))
 * [DFRobot Pirate 4WD](http://www.dfrobot.com/index.php?route=product/product&product_id=97#.Vk0P2iArLeQ)
