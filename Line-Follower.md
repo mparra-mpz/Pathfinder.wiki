@@ -17,7 +17,7 @@ The [QRD1114 sensor](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/QR
 ## Software Components
 * [Control Movements Software Components](https://github.com/mparra-mpz/Pathfinder/wiki/Control-Movements#software-components)
 
-## Hadrware Assembly
+## Hardware Assembly
 
 ![](https://github.com/mparra-mpz/Pathfinder/blob/master/doc/images/LineFollower2_bb.png)
 
