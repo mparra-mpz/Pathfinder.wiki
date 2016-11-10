@@ -6,4 +6,4 @@ Pathfinder is a robotic project to resolve 5 simple challenges during November 2
 * [Line Follower](https://github.com/mparra-mpz/Pathfinder/wiki/Line-Follower)
 * Light Follower
 * Bluetooth Control
-* Obstacle Detection
+* Autonomous Control
